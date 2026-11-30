@@ -51,7 +51,7 @@ jobs:
       # cosign-release pin is invisible to Dependabot and goes stale silently.
       - name: Install cosign
         if: ${{ inputs.publish }}
-        uses: sigstore/cosign-installer@v4.1.3
+        uses: sigstore/cosign-installer@v4.1.4
 
       # Set up BuildKit Docker container builder to be able to build
       # multi-platform images and export cache
